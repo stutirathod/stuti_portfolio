@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stuti Rathod — Data Analyst</title>
+  <meta name="description" content="Stuti Rathod is a data analyst and postgraduate student in Big Data Analytics, building forecasting models and full-stack applications.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230C1116'/><circle cx='16' cy='16' r='7' stroke='%233FCB93' stroke-width='2' fill='none'/></svg>">
+  <link rel="canonical" href="https://example.com/">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Stuti Rathod — Data Analyst">
+  <meta property="og:description" content="Data analyst and postgraduate student in Big Data Analytics, building forecasting models and full-stack applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stuti Rathod — Data Analyst">
+  <meta name="twitter:description" content="Data analyst and postgraduate student in Big Data Analytics, building forecasting models and full-stack applications.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Stuti Rathod",
+    "jobTitle": "Data Analyst",
+    "url": "https://example.com",
+    "sameAs": ["https://github.com/stutirathod", "https://www.linkedin.com/in/stutirathod"]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    @keyframes timeline-pulse { 0%, 100% { box-shadow: 0 0 8px rgba(63,203,147,0.6), 0 0 20px rgba(63,203,147,0.3); } 50% { box-shadow: 0 0 14px rgba(63,203,147,0.9), 0 0 30px rgba(63,203,147,0.4); } }
+  </style>
+  <script src="js/main.min.js" defer></script>
+</head>
+<body class="font-sans antialiased">
+
+  <!-- Skip to content -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md">
+    Skip to content
+  </a>
+
+  <!-- ===== Navigation ===== -->
+  <header id="main-header" class="sticky top-0 z-40 w-full bg-background/80 backdrop-blur-md transition-[border-color] duration-300" style="border-bottom: 1px solid transparent">
+    <nav id="main-nav" class="relative mx-auto flex max-w-5xl items-center justify-between px-6 pt-12 pb-0 transition-[padding] duration-300">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-1 font-mono text-sm tracking-wide">
+        Stuti<span class="text-primary">.</span>Rathod
+      </a>
+
+      <!-- Desktop links (centered) -->
+      <div class="hidden items-center gap-8 md:flex absolute left-1/2 -translate-x-1/2">
+        <a href="#about" class="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
+        <a href="#skills" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Skills</a>
+        <a href="#projects" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Projects</a>
+        <a href="#experience" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Experience</a>
+        <a href="#contact" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="hidden md:inline-flex items-center rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity">Get in touch</a>
+
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" class="flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:text-foreground hover:bg-muted transition-colors md:hidden">
+        <span class="sr-only">Open menu</span>
+        <svg aria-hidden="true" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" aria-hidden="true" class="hidden border-t border-border bg-background px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-4">
+        <a href="#about" class="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
+        <a href="#skills" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Skills</a>
+        <a href="#projects" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Projects</a>
+        <a href="#experience" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Experience</a>
+        <a href="#contact" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero Section ===== -->
+    <section id="about" class="py-[calc(32px+5vh)]">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-3" data-animate>
+          <div class="lg:col-span-2">
+            <span class="inline-flex items-center gap-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium tracking-wide mb-6 font-mono text-primary">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary"></span>
+              Open to work · Ahmedabad, India
+            </span>
+            <h1 class="font-serif font-semibold tracking-tight text-4xl sm:text-5xl lg:text-6xl" style="max-width: 13ch">
+              Building models that hold up out-of-sample.
+            </h1>
+            <p class="mt-6 max-w-xl text-lg text-muted-foreground">
+              I'm a postgraduate student in Big Data Analytics with a full-stack development background — I care about getting the methodology right before chasing an accuracy number.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#projects" class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity">View projects</a>
+              <a href="#contact" class="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">Get in touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero graphic — two overlapping rings -->
+      <div id="hero-gradient-wrap" class="mx-auto px-6 mt-12 md:mt-16" style="max-width: 1152px" data-animate data-delay="1">
+        <div class="rounded-2xl p-8 md:p-16 flex items-center justify-center" style="background: linear-gradient(to top, rgba(63,203,147,0.12), transparent)">
+          <svg class="w-full max-w-3xl" viewBox="0 0 370 220" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ring-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3FCB93" stop-opacity="0.9"/><stop offset="50%" stop-color="#3FCB93" stop-opacity="0.08"/><stop offset="100%" stop-color="#3FCB93" stop-opacity="0.9"/>
+              </linearGradient>
+              <linearGradient id="ring-grad-2" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#DCE4EA" stop-opacity="0.85"/><stop offset="50%" stop-color="#DCE4EA" stop-opacity="0.08"/><stop offset="100%" stop-color="#DCE4EA" stop-opacity="0.85"/>
+              </linearGradient>
+              <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="5" stroke="#3FCB93" stroke-width="0.5" opacity="0.15"/>
+              </pattern>
+              <clipPath id="clip-right"><circle cx="260" cy="110" r="95"/></clipPath>
+              <filter id="knob-glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <circle cx="110" cy="110" r="95" fill="url(#hatch)" clip-path="url(#clip-right)"/>
+            <circle cx="110" cy="110" r="95" fill="#3FCB93" opacity="0" clip-path="url(#clip-right)" id="overlap-glow"/>
+            <g class="hero-ring-1">
+              <circle cx="110" cy="110" r="95" stroke="url(#ring-grad-1)" stroke-width="0.75" fill="none"/>
+              <g class="hero-knob" filter="url(#knob-glow)">
+                <circle cx="110" cy="15" r="4" fill="#3FCB93" opacity="0.2"/>
+                <circle cx="110" cy="15" r="1.5" fill="#3FCB93"/>
+              </g>
+            </g>
+            <g class="hero-ring-2">
+              <circle cx="260" cy="110" r="95" stroke="url(#ring-grad-2)" stroke-width="0.75" fill="none"/>
+              <g class="hero-knob" filter="url(#knob-glow)">
+                <circle cx="260" cy="205" r="4" fill="#DCE4EA" opacity="0.2"/>
+                <circle cx="260" cy="205" r="1.5" fill="#DCE4EA"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Below image — 1/3 + 2/3 -->
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="mt-12 grid gap-8 md:mt-16 md:grid-cols-3 md:gap-12" data-animate data-delay="2">
+          <div>
+            <h2 class="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">What I actually do</h2>
+          </div>
+          <div class="md:col-span-2">
+            <p class="text-lg font-medium text-foreground leading-relaxed">
+              I've shipped a production MERN application, and I'm now building two independent projects that sit closer to data science.
+            </p>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              A stock-return forecasting model comparing deep learning against classical statistics, and an AI-powered recommendation engine that structures unstructured review data.
+            </p>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              I care about getting the methodology right before the model — chronological train/test splits, stationary feature engineering, residual diagnostics — rather than chasing an accuracy number that doesn't hold up out-of-sample.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats Ticker ===== -->
+    <section aria-label="Highlights" class="border-y border-border bg-muted overflow-hidden" style="margin-top: calc(24px + 4vh)">
+      <div class="ticker-track" id="ticker">
+        <div class="tick">LSTM RMSE <b class="up">0.0133</b> vs ARIMA 0.0141</div>
+        <div class="tick">CafeSuitsYou — <b class="amber">13</b> AI-scored attributes per cafe</div>
+        <div class="tick">MAPE improved <b class="up">12%</b> over statistical baseline</div>
+        <div class="tick">UESI — <b>4</b> core modules shipped in production</div>
+        <div class="tick">14-day sequential lookback window, no data leakage</div>
+        <div class="tick">M.Sc. Big Data Analytics — <b class="amber">2025–2027</b></div>
+        <div class="tick">LSTM RMSE <b class="up">0.0133</b> vs ARIMA 0.0141</div>
+        <div class="tick">CafeSuitsYou — <b class="amber">13</b> AI-scored attributes per cafe</div>
+        <div class="tick">MAPE improved <b class="up">12%</b> over statistical baseline</div>
+        <div class="tick">UESI — <b>4</b> core modules shipped in production</div>
+        <div class="tick">14-day sequential lookback window, no data leakage</div>
+        <div class="tick">M.Sc. Big Data Analytics — <b class="amber">2025–2027</b></div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="border-b border-border py-[calc(24px+4vh)]">
+      <div class="mx-auto max-w-5xl px-6">
+        <p class="text-sm font-semibold uppercase tracking-widest text-muted-foreground font-mono">Toolset</p>
+        <h2 class="mt-3 font-serif text-3xl font-bold tracking-tight sm:text-4xl">What I build with</h2>
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-border" data-animate="fade">
+          <div class="border-r border-b border-border p-6">
+            <p class="font-mono text-xs uppercase tracking-wider text-amber mb-4">Languages</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Python</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">SQL</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Java</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">JavaScript</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">HTML/CSS</span>
+            </div>
+          </div>
+          <div class="border-r border-b border-border p-6">
+            <p class="font-mono text-xs uppercase tracking-wider text-amber mb-4">Data &amp; ML</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Data Modeling</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Feature Engineering</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">LSTM</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">ARIMA</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Query Optimization</span>
+            </div>
+          </div>
+          <div class="border-r border-b border-border p-6">
+            <p class="font-mono text-xs uppercase tracking-wider text-amber mb-4">Databases</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">MySQL</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Oracle</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">PostgreSQL</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">MongoDB</span>
+            </div>
+          </div>
+          <div class="border-r border-b border-border p-6">
+            <p class="font-mono text-xs uppercase tracking-wider text-amber mb-4">Tools</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Git / GitHub</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Excel</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">VS Code</span>
+              <span class="font-mono text-xs rounded-sm border border-border px-3 py-1.5">Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects Zigzag ===== -->
+    <section id="projects" class="py-[calc(24px+4vh)]">
+      <div class="mx-auto max-w-5xl px-6 space-y-20 md:space-y-28">
+
+        <p class="text-sm font-semibold uppercase tracking-widest text-muted-foreground font-mono" data-animate>Selected work</p>
+
+        <!-- Row 1: Text left, mockup right — Algo Trading -->
+        <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16 -mt-14" data-animate>
+          <div>
+            <div class="flex items-center gap-3 flex-wrap">
+              <h3 class="font-serif text-2xl font-semibold sm:text-3xl">Algorithmic Trading: LSTM vs. ARIMA</h3>
+              <span class="font-mono text-xs rounded-full border border-primary text-primary px-3 py-1">Research</span>
+            </div>
+            <p class="mt-4 text-muted-foreground leading-relaxed">Forecasted daily stock returns on a liquid NSE-listed equity by engineering stationary technical indicators (daily return, intraday volatility, VWAP distance, volume change), then compared a multivariate LSTM network against a univariate ARIMA(5,0,0) baseline on a strict chronological out-of-sample split.</p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Python</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Keras/TensorFlow</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">statsmodels</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">pandas</span>
+            </div>
+            <a href="https://github.com/stutirathod/Algo_trading" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1.5 text-sm border-b border-border hover:border-primary hover:text-primary transition-colors">View code ↗</a>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden h-80 md:h-96 flex items-center justify-center p-6 bg-black border border-white/10">
+            <div class="relative w-full max-w-[280px]">
+              <div class="rounded-2xl bg-background p-5 border border-white/10">
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-[11px] font-semibold font-mono text-gray-200">Model Comparison</span>
+                  <span class="text-[10px] text-gray-500 font-mono">Test set</span>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between text-[10px] font-mono text-gray-400 mb-1"><span>RMSE</span><span>ARIMA 0.0141 · <b class="text-primary">LSTM 0.0133</b></span></div>
+                    <div class="bar-track"><div class="bar arima" style="width:100%"></div></div>
+                    <div class="bar-track mt-1"><div class="bar lstm" style="width:94.6%"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-[10px] font-mono text-gray-400 mb-1"><span>MAPE</span><span>ARIMA 1.84% · <b class="text-primary">LSTM 1.62%</b></span></div>
+                    <div class="bar-track"><div class="bar arima" style="width:100%"></div></div>
+                    <div class="bar-track mt-1"><div class="bar lstm" style="width:88%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Mockup left, text right — CafeSuitsYou -->
+        <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16" data-animate>
+          <div class="relative rounded-2xl overflow-hidden h-80 md:h-96 flex items-center justify-center p-6 lg:order-none order-last bg-black border border-white/10">
+            <div class="relative w-full max-w-[280px]">
+              <div class="rounded-2xl bg-background p-5 border border-white/10">
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-[11px] font-semibold font-mono text-gray-200">Match Score</span>
+                  <span class="rounded-full bg-primary/10 px-2 py-0.5 text-[9px] font-semibold text-primary font-mono">Work-friendly</span>
+                </div>
+                <p class="text-3xl font-bold text-gray-100 tracking-tight font-mono">92<span class="text-lg text-gray-500">%</span></p>
+                <div class="mt-4 space-y-2.5">
+                  <div class="flex items-center justify-between"><span class="text-[10px] text-gray-400 font-mono">Quietness</span><div class="bar-track w-20"><div class="bar lstm" style="width:88%"></div></div></div>
+                  <div class="flex items-center justify-between"><span class="text-[10px] text-gray-400 font-mono">WiFi quality</span><div class="bar-track w-20"><div class="bar lstm" style="width:95%"></div></div></div>
+                  <div class="flex items-center justify-between"><span class="text-[10px] text-gray-400 font-mono">Budget fit</span><div class="bar-track w-20"><div class="bar lstm" style="width:70%"></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-3 flex-wrap">
+              <h3 class="font-serif text-2xl font-semibold sm:text-3xl">CafeSuitsYou</h3>
+              <span class="font-mono text-xs rounded-full border border-amber text-amber px-3 py-1">In progress</span>
+            </div>
+            <p class="mt-4 text-muted-foreground leading-relaxed">AI-powered cafe discovery platform for Ahmedabad. An LLM pipeline converts unstructured Google reviews and photos into structured attributes (quietness, work-friendliness, WiFi quality, budget, comfort), and a weighted scoring engine matches these against user intent — surfacing a match % with a plain-language "why it matches."</p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Next.js</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Node.js / Express</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">PostgreSQL</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">OpenAI / Gemini</span>
+            </div>
+            <a href="https://github.com/stutirathod/Cafesuitsyou" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1.5 text-sm border-b border-border hover:border-primary hover:text-primary transition-colors">View code ↗</a>
+          </div>
+        </div>
+
+        <!-- Row 3: Text left, mockup right — UESI -->
+        <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16" data-animate>
+          <div>
+            <div class="flex items-center gap-3 flex-wrap">
+              <h3 class="font-serif text-2xl font-semibold sm:text-3xl">UESI Platform</h3>
+              <span class="font-mono text-xs rounded-full border border-border text-foreground px-3 py-1">Client work</span>
+            </div>
+            <p class="mt-4 text-muted-foreground leading-relaxed">Full-stack MERN platform built for a nonprofit client — donations, structured course listings, event timelines, and feedback collection, with a role-based authentication layer separating admin and public access. Built during a project internship at Maxgen Technologies.</p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">React</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Node.js</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">Express</span>
+              <span class="font-mono text-xs text-muted-foreground border border-border rounded-sm px-2.5 py-1">MongoDB</span>
+            </div>
+            <a href="https://github.com/stutirathod/UESI" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1.5 text-sm border-b border-border hover:border-primary hover:text-primary transition-colors">View code ↗</a>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden h-80 md:h-96 flex items-center justify-center p-6 bg-black border border-white/10">
+            <div class="relative w-full max-w-[280px]">
+              <div class="rounded-2xl bg-background p-5 border border-white/10">
+                <div class="flex items-center justify-between mb-5">
+                  <span class="text-[11px] font-semibold font-mono text-gray-200">Modules Shipped</span>
+                  <span class="text-[10px] text-gray-500 font-mono">Production</span>
+                </div>
+                <div class="space-y-3">
+                  <div class="flex items-center gap-3"><svg class="h-4 w-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg><span class="text-[11px] text-gray-200 font-mono">Donations</span></div>
+                  <div class="flex items-center gap-3"><svg class="h-4 w-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg><span class="text-[11px] text-gray-200 font-mono">Course listings</span></div>
+                  <div class="flex items-center gap-3"><svg class="h-4 w-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg><span class="text-[11px] text-gray-200 font-mono">Event timelines</span></div>
+                  <div class="flex items-center gap-3"><svg class="h-4 w-4 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg><span class="text-[11px] text-gray-200 font-mono">Role-based auth</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Timeline: Experience + Education ===== -->
+    <section id="experience" class="py-[calc(48px+8vh)] border-t border-border">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2" style="gap: 6rem">
+          <!-- Left: Sticky heading -->
+          <div class="md:sticky md:top-32 md:self-start">
+            <span class="inline-block rounded-full border border-border px-4 py-1.5 text-xs font-medium tracking-wide mb-6 font-mono text-muted-foreground">Timeline</span>
+            <h2 class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Where I've worked &amp; studied</h2>
+            <p class="mt-4 text-muted-foreground leading-relaxed">From a full-stack internship at a nonprofit-focused agency to a postgraduate program in Big Data Analytics.</p>
+          </div>
+          <!-- Right: Timeline -->
+          <div class="relative" style="padding-left: 2rem">
+            <div class="absolute top-0 bottom-0" style="left: 5px; width: 1px; background: linear-gradient(to bottom, var(--color-primary), var(--color-border))"></div>
+
+            <!-- M.Sc — current, pulsing -->
+            <div class="relative pb-16" data-animate>
+              <div class="absolute" style="left: -2rem; top: 0.35rem">
+                <div style="width: 11px; height: 11px; border-radius: 50%; background: #3FCB93; box-shadow: 0 0 8px rgba(63,203,147,0.6), 0 0 20px rgba(63,203,147,0.3); animation: timeline-pulse 2s ease-in-out infinite"></div>
+              </div>
+              <p class="text-sm font-medium text-muted-foreground font-mono">2025 – 2027</p>
+              <h3 class="mt-3 text-base font-semibold">M.Sc. Big Data Analytics</h3>
+              <p class="mt-1 text-sm text-muted-foreground leading-relaxed">St. Xavier's College, Ahmedabad · In progress</p>
+            </div>
+
+            <!-- Internship -->
+            <div class="relative pb-16" data-animate>
+              <div class="absolute" style="left: -2rem; top: 0.35rem">
+                <div style="width: 11px; height: 11px; border-radius: 50%; background: var(--color-muted-foreground)"></div>
+              </div>
+              <p class="text-sm font-medium text-muted-foreground font-mono">Jul 2024 – Mar 2025</p>
+              <h3 class="mt-3 text-base font-semibold">Project Intern, Full-Stack Developer</h3>
+              <p class="mt-1 text-sm text-muted-foreground">Maxgen Technologies Pvt. Ltd.</p>
+              <ul class="mt-2 space-y-1.5 text-sm text-muted-foreground list-disc list-inside">
+                <li>Built and shipped the UESI platform end-to-end — schema design, REST APIs, and a responsive React frontend.</li>
+                <li>Implemented role-based authentication and collaborated directly with the client on requirements.</li>
+              </ul>
+            </div>
+
+            <!-- BCA -->
+            <div class="relative pb-16" data-animate>
+              <div class="absolute" style="left: -2rem; top: 0.35rem">
+                <div style="width: 11px; height: 11px; border-radius: 50%; background: var(--color-muted-foreground)"></div>
+              </div>
+              <p class="text-sm font-medium text-muted-foreground font-mono">2022 – 2025</p>
+              <h3 class="mt-3 text-base font-semibold">Bachelor of Computer Applications</h3>
+              <p class="mt-1 text-sm text-muted-foreground">St. Xavier's College, Ahmedabad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section id="certifications" class="border-t border-border py-[calc(24px+4vh)]">
+      <div class="mx-auto max-w-5xl px-6" data-animate="fade">
+        <p class="text-sm font-semibold uppercase tracking-widest text-muted-foreground font-mono">Certifications</p>
+        <div class="mt-6 rounded-md border border-dashed border-border p-5 font-mono text-sm text-muted-foreground max-w-2xl">
+          No certifications added yet — send the names/issuers and they'll be slotted in here.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="py-[calc(48px+8vh)]">
+      <div class="relative mx-auto max-w-2xl text-center rounded-2xl bg-black border border-border p-8 md:p-12" style="box-shadow: 0 -20px 50px -15px rgba(63,203,147,0.08); background-image: radial-gradient(80% 50% at 50% 0%, rgb(26,34,44) 0%, transparent 70%)" data-animate>
+        <h2 class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Let's talk</h2>
+        <p class="mt-4 text-lg text-muted-foreground">Open to Data Analyst, Junior Data Scientist, and Analytics Engineer roles.</p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <a href="mailto:stutirathod712@gmail.com" class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity">stutirathod712@gmail.com</a>
+          <a href="tel:+917043832286" class="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors">+91 70438 32286</a>
+        </div>
+        <div class="mt-6 flex items-center justify-center gap-6 text-sm">
+          <a href="https://github.com/stutirathod" target="_blank" rel="noopener" class="border-b border-border hover:border-primary hover:text-primary transition-colors pb-0.5">GitHub</a>
+          <a href="https://www.linkedin.com/in/stutirathod" target="_blank" rel="noopener" class="border-b border-border hover:border-primary hover:text-primary transition-colors pb-0.5">LinkedIn</a>
+        </div>
+        <p class="mt-8 text-xs font-mono text-muted-foreground">Ahmedabad, India</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="border-t border-border py-12">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <a href="/" class="font-mono text-sm tracking-wide">Stuti<span class="text-primary">.</span>Rathod</a>
+          <p class="mt-2 text-sm text-muted-foreground">Data Analyst &amp; Full-Stack Developer</p>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="https://github.com/stutirathod" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-11 h-11 rounded-md text-muted-foreground hover:text-foreground transition-colors" aria-label="GitHub">
+            <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/stutirathod" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-11 h-11 rounded-md text-muted-foreground hover:text-foreground transition-colors" aria-label="LinkedIn">
+            <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:stutirathod712@gmail.com" class="inline-flex items-center justify-center w-11 h-11 rounded-md text-muted-foreground hover:text-foreground transition-colors" aria-label="Email">
+            <svg aria-hidden="true" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-border pt-8 text-center text-sm text-muted-foreground">
+        <p>&copy; 2026 Stuti Rathod. Built with the Cocoon template.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
